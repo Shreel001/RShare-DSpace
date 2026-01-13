@@ -1,0 +1,1560 @@
+[
+    {
+        "files": [
+            {
+                "id": 51332093,
+                "name": "Azad, Bita (1).pdf",
+                "size": 2649056,
+                "is_link_only": false,
+                "download_url": "https://ndownloader.figshare.com/files/51332093",
+                "supplied_md5": "6c6344124ef03091c19a40a5693b8dcc",
+                "computed_md5": "6c6344124ef03091c19a40a5693b8dcc",
+                "mimetype": "application/pdf"
+            }
+        ],
+        "folder_structure": {},
+        "authors": [
+            {
+                "id": 20460338,
+                "full_name": "Bita Azad",
+                "first_name": "Bita",
+                "last_name": "Azad",
+                "is_active": false,
+                "url_name": "_",
+                "orcid_id": ""
+            }
+        ],
+        "custom_fields": [
+            {
+                "name": "Editor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Editor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Contributor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Contributor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Language",
+                "value": "English",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1000
+                    },
+                    "placeholder": "Language"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Degree",
+                "value": [
+                    "Master of Applied Science"
+                ],
+                "settings": {
+                    "options": [
+                        "Bachelor of Interior Design",
+                        "Bachelor of Urban and Regional Planning",
+                        "Doctor of Philosophy",
+                        "Bachelor of Engineering",
+                        "Master of Health Science",
+                        "Master of Applied Science",
+                        "Master of Architecture",
+                        "Master of Arts",
+                        "Master of Building Science",
+                        "Master of Business Administration",
+                        "Master of Computer Science",
+                        "Master of Digital Media",
+                        "Master of Engineering",
+                        "Master of Environmental Applied Science and Management",
+                        "Master of Fine Arts",
+                        "Master of Management Science",
+                        "Master of Nursing",
+                        "Master of Planning",
+                        "Master of Professional Communication",
+                        "Master of Science",
+                        "Master of Social Work",
+                        "Spatial Analysis",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Select Degree Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Program",
+                "value": [
+                    "Electrical and Computer Engineering"
+                ],
+                "settings": {
+                    "options": [
+                        "Aerospace Engineering",
+                        "Applied Mathematics",
+                        "Architecture",
+                        "Biomedical Engineering",
+                        "Biomedical Physics",
+                        "Building Science",
+                        "Chemical Engineering",
+                        "Chemistry & Biology",
+                        "Child and Youth Care",
+                        "Civil Engineering",
+                        "Communication and Culture",
+                        "Computer Science",
+                        "Criminology and Social Justice",
+                        "Computer Networks",
+                        "Digital Media",
+                        "Documentary Media",
+                        "Early Childhood Studies",
+                        "Economics",
+                        "Electrical and Computer Engineering",
+                        "Environmental Applied Science and Management",
+                        "Fashion",
+                        "Film and Photography Preservation and Collection Management",
+                        "Immigration and Settlement Studies",
+                        "Industrial Engineering",
+                        "Interior Design",
+                        "Literatures of Modernity",
+                        "International Economics and Finance",
+                        "MBA in Management of Technology and Innovation",
+                        "MBA Global",
+                        "Mechanical and Industrial Engineering",
+                        "Media Production",
+                        "Molecular Science",
+                        "Nursing",
+                        "Philosophy",
+                        "Photographic Preservation and Collections Management",
+                        "Professional Communication",
+                        "Psychology",
+                        "Public Policy and Administration",
+                        "Social Work",
+                        "Sociology",
+                        "Spatial Analysis",
+                        "Urban Development",
+                        "Business Management (TRSM)",
+                        "Information Technology Management (TRSM)",
+                        "Management (TRSM)",
+                        "Undergraduate Research",
+                        "Policy Studies",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Program",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Granting Institution",
+                "value": "Toronto Metropolitan University",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 2500
+                    },
+                    "placeholder": "Granting Institution"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "LAC Thesis Type",
+                "value": [
+                    "Thesis"
+                ],
+                "settings": {
+                    "options": [
+                        "Dissertation",
+                        "Thesis",
+                        "MRP",
+                        "Thesis Project"
+                    ],
+                    "placeholder": "Select Thesis Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Thesis Advisor",
+                "value": "Dr. Faezeh Ensan, Dr. Dimitri Androutsos",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Thesis Advisor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Year",
+                "value": "2024",
+                "settings": {
+                    "validations": {
+                        "min_length": 4,
+                        "max_length": 4
+                    },
+                    "placeholder": "Year"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            }
+        ],
+        "figshare_url": "https://rshare.library.torontomu.ca/articles/thesis/Enhanced_Biomedical_Factoid_Question_Answering_through_Biomedical_Knowledge_Integration/28072193",
+        "download_disabled": false,
+        "description": "<p>Factoid question answering requires short, factual responses. In the biomedical domain, this involves extracting specific answers from articles. Despite recent progress using pre-trained language models (LMs) for passage retrieval and text comprehension, challenges persist due to limited biomedical datasets, affecting LM accuracy. This thesis introduces the Biomedical Knowledge-enhanced Question Answering Framework (BK-QAF), incorporating knowledge from the Unified Medical Language System (UMLS) to enhance comprehension and reasoning. The framework uses a graph attention network (GAT) to prioritize UMLS concepts by relevance, facilitating precise answers.</p>\n<p>BK-QAF’s effectiveness was assessed using three distinct GAT architectures, demonstrating robustness across different configurations. Empirical evaluations with the BioASQ datasets show that BK-QAF significantly outperforms state-of-the-art baselines in Strict Accuracy (SAcc) and Mean Reciprocal Rank (MRR). This thesis highlights BK-QAF’s potential to improve performance in biomedical question answering.</p>",
+        "funding": null,
+        "funding_list": [],
+        "version": 1,
+        "status": "public",
+        "size": 2649056,
+        "created_date": "2024-12-20T17:29:29Z",
+        "modified_date": "2024-12-20T17:29:29Z",
+        "is_public": true,
+        "is_confidential": false,
+        "is_metadata_record": false,
+        "confidential_reason": "",
+        "metadata_reason": "",
+        "license": {
+            "value": 43,
+            "name": "In Copyright",
+            "url": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "tags": [
+            "Factoid Question Answering",
+            "Biomedical Domain",
+            "Pre-trained Language Models (LMs)",
+            "Unified Medical Language System (UMLS)",
+            "Biomedical Knowledge-enhanced Question Answering Framework (BK-QAF)",
+            "Graph Attention Network (GAT)",
+            "Passage Retrieval",
+            "Text Comprehension",
+            "BioASQ Datasets",
+            "Strict Accuracy (SAcc)"
+        ],
+        "keywords": [
+            "Factoid Question Answering",
+            "Biomedical Domain",
+            "Pre-trained Language Models (LMs)",
+            "Unified Medical Language System (UMLS)",
+            "Biomedical Knowledge-enhanced Question Answering Framework (BK-QAF)",
+            "Graph Attention Network (GAT)",
+            "Passage Retrieval",
+            "Text Comprehension",
+            "BioASQ Datasets",
+            "Strict Accuracy (SAcc)"
+        ],
+        "categories": [
+            {
+                "id": 41061,
+                "title": "Artificial intelligence, n.e.c.",
+                "parent_id": 41010,
+                "path": "/41010/41061",
+                "source_id": "",
+                "taxonomy_id": 112
+            },
+            {
+                "id": 41055,
+                "title": "Logic programming in artificial intelligence",
+                "parent_id": 41010,
+                "path": "/41010/41055",
+                "source_id": "",
+                "taxonomy_id": 112
+            },
+            {
+                "id": 41022,
+                "title": "Machine learning",
+                "parent_id": 41010,
+                "path": "/41010/41022",
+                "source_id": "",
+                "taxonomy_id": 112
+            },
+            {
+                "id": 42456,
+                "title": "Machine learning systems",
+                "parent_id": 42423,
+                "path": "/42423/42456",
+                "source_id": "",
+                "taxonomy_id": 112
+            }
+        ],
+        "references": [],
+        "has_linked_file": false,
+        "citation": "Azad, Bita (2024). Enhanced Biomedical Factoid Question Answering through Biomedical Knowledge Integration. Toronto Metropolitan University. Thesis. https://doi.org/10.32920/28072193.v1",
+        "related_materials": [],
+        "is_embargoed": false,
+        "embargo_date": null,
+        "embargo_type": "file",
+        "embargo_title": "",
+        "embargo_reason": "",
+        "embargo_options": [],
+        "id": 28072193,
+        "title": "Enhanced Biomedical Factoid Question Answering through Biomedical Knowledge Integration",
+        "doi": "10.32920/28072193.v1",
+        "handle": "",
+        "url": "https://api.figshare.com/v2/articles/28072193",
+        "published_date": "2024-12-20T17:29:28Z",
+        "thumb": "https://s3.eu-west-1.amazonaws.com/ppreviews-ryerson-4196450856/51332093/thumb.png",
+        "defined_type": 8,
+        "defined_type_name": "thesis",
+        "group_id": 35724,
+        "url_private_api": "https://api.figshare.com/v2/account/articles/28072193",
+        "url_public_api": "https://api.figshare.com/v2/articles/28072193",
+        "url_private_html": "https://figshare.com/account/articles/28072193",
+        "url_public_html": "https://rshare.library.torontomu.ca/articles/thesis/Enhanced_Biomedical_Factoid_Question_Answering_through_Biomedical_Knowledge_Integration/28072193",
+        "timeline": {
+            "posted": "2024-12-20T17:29:28",
+            "firstOnline": "2024-12-20T17:29:28"
+        },
+        "resource_title": null,
+        "resource_doi": null
+    },
+    {
+        "files": [
+            {
+                "id": 31960118,
+                "name": "Al-Qawasmi, Mousa.pdf",
+                "size": 696506,
+                "is_link_only": false,
+                "download_url": "https://ndownloader.figshare.com/files/31960118",
+                "supplied_md5": "ffc34eb2d8fb34399561eabbe6fc1a63",
+                "computed_md5": "ffc34eb2d8fb34399561eabbe6fc1a63",
+                "mimetype": "application/pdf"
+            }
+        ],
+        "folder_structure": {},
+        "authors": [
+            {
+                "id": 11859712,
+                "full_name": "Mousa Al-Qawasmi",
+                "first_name": "Mousa",
+                "last_name": "Al-Qawasmi",
+                "is_active": false,
+                "url_name": "_",
+                "orcid_id": ""
+            }
+        ],
+        "custom_fields": [
+            {
+                "name": "Editor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Editor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Contributor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Contributor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Language",
+                "value": "English",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1000
+                    },
+                    "placeholder": "Language"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Degree",
+                "value": [
+                    "Master of Applied Science"
+                ],
+                "settings": {
+                    "options": [
+                        "Bachelor of Interior Design",
+                        "Bachelor of Urban and Regional Planning",
+                        "Doctor of Philosophy",
+                        "Bachelor of Engineering",
+                        "Master of Health Science",
+                        "Master of Applied Science",
+                        "Master of Architecture",
+                        "Master of Arts",
+                        "Master of Building Science",
+                        "Master of Business Administration",
+                        "Master of Computer Science",
+                        "Master of Digital Media",
+                        "Master of Engineering",
+                        "Master of Environmental Applied Science and Management",
+                        "Master of Fine Arts",
+                        "Master of Management Science",
+                        "Master of Nursing",
+                        "Master of Planning",
+                        "Master of Professional Communication",
+                        "Master of Science",
+                        "Master of Social Work",
+                        "Spatial Analysis",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Select Degree Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Program",
+                "value": [
+                    "Electrical and Computer Engineering"
+                ],
+                "settings": {
+                    "options": [
+                        "Aerospace Engineering",
+                        "Applied Mathematics",
+                        "Architecture",
+                        "Biomedical Engineering",
+                        "Biomedical Physics",
+                        "Building Science",
+                        "Chemical Engineering",
+                        "Chemistry & Biology",
+                        "Child and Youth Care",
+                        "Civil Engineering",
+                        "Communication and Culture",
+                        "Computer Science",
+                        "Criminology and Social Justice",
+                        "Computer Networks",
+                        "Digital Media",
+                        "Documentary Media",
+                        "Early Childhood Studies",
+                        "Economics",
+                        "Electrical and Computer Engineering",
+                        "Environmental Applied Science and Management",
+                        "Fashion",
+                        "Film and Photography Preservation and Collection Management",
+                        "Immigration and Settlement Studies",
+                        "Industrial Engineering",
+                        "Interior Design",
+                        "Literatures of Modernity",
+                        "International Economics and Finance",
+                        "MBA in Management of Technology and Innovation",
+                        "MBA Global",
+                        "Mechanical and Industrial Engineering",
+                        "Media Production",
+                        "Molecular Science",
+                        "Nursing",
+                        "Philosophy",
+                        "Photographic Preservation and Collections Management",
+                        "Professional Communication",
+                        "Psychology",
+                        "Public Policy and Administration",
+                        "Social Work",
+                        "Sociology",
+                        "Spatial Analysis",
+                        "Urban Development",
+                        "Business Management (TRSM)",
+                        "Information Technology Management (TRSM)",
+                        "Management (TRSM)",
+                        "Undergraduate Research",
+                        "Policy Studies",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Program",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Granting Institution",
+                "value": "Ryerson University",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 2500
+                    },
+                    "placeholder": "Granting Institution"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "LAC Thesis Type",
+                "value": [
+                    "Thesis"
+                ],
+                "settings": {
+                    "options": [
+                        "Dissertation",
+                        "Thesis",
+                        "MRP",
+                        "Thesis Project"
+                    ],
+                    "placeholder": "Select Thesis Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Thesis Advisor",
+                "value": "Andy Ye",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Thesis Advisor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Year",
+                "value": "2020",
+                "settings": {
+                    "validations": {
+                        "min_length": 4,
+                        "max_length": 4
+                    },
+                    "placeholder": "Year"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            }
+        ],
+        "figshare_url": "https://rshare.library.torontomu.ca/articles/thesis/Investigating_the_Efficiency_of_the_VPR_and_COFFE_Area_Models_in_Predicting_the_Layout_Area_of_FPGA_Lookup_Tables/17303846",
+        "download_disabled": false,
+        "description": "A single tile in a mesh-based FPGA includes both the routing block and the logic\nblock. The area estimate of a tile in an FPGA is used to determine the physical\nlength of an FPGA’s routing segments. An estimate of the physical length of the\nrouting segments is needed in order to accurately assess the performance of a\nproposed FPGA architecture. The VPR (Versatile Place and Route) and the\nCOFFE (Circuit Optimization for FPGA Exploration) tools are widely used meshbased FPGA exploration environments. These tools map, place, and route\nbenchmark circuits on FPGA architectures. Subsequently, based on area and delay\nmeasurements, the best architectural parameters of an FPGA are decided. The area\nmodels of the VPR and COFEE tools take only transistor size as input to estimate\nthe area of a circuit. Realistically, the layout area of a circuit depends on both the\ntransistor size and the number of metal layers that are available to route the circuit.\nThis work measures the effect of the number of metal layers that are available for\nrouting on FPGA layout area through a series of carefully laid out 4-LUTs (4-input\nLookup Tables). Based on measured results, a correction factor for the COFFE area equation is determined. The correction factor is a function of both the\ntransistor drive strength and the number of metal layers that are available for\nrouting. Consequently, a new area estimation equation, that is based on the\nCOFFE area model, is determined. The proposed area equation takes into\nconsideration the effect of both the transistor drive strength and the number of\nmetal layers that are available for routing on layout area. The area prediction error\nof the proposed area equation is significantly less than the area prediction errors of\nthe VPR and COFFE area models.",
+        "funding": null,
+        "funding_list": [],
+        "version": 1,
+        "status": "public",
+        "size": 696506,
+        "created_date": "2024-10-21T20:09:58Z",
+        "modified_date": "2024-10-21T20:09:58Z",
+        "is_public": true,
+        "is_confidential": false,
+        "is_metadata_record": false,
+        "confidential_reason": "",
+        "metadata_reason": "",
+        "license": {
+            "value": 43,
+            "name": "In Copyright",
+            "url": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "tags": [
+            "Field programmable gate arrays",
+            "Computer networks -- Access control",
+            "Field programmable gate arrays -- Design and construction"
+        ],
+        "keywords": [
+            "Field programmable gate arrays",
+            "Computer networks -- Access control",
+            "Field programmable gate arrays -- Design and construction"
+        ],
+        "categories": [
+            {
+                "id": 42459,
+                "title": "Computer engineering, n.e.c.",
+                "parent_id": 42423,
+                "path": "/42423/42459",
+                "source_id": "",
+                "taxonomy_id": 112
+            }
+        ],
+        "references": [],
+        "has_linked_file": false,
+        "citation": "Al-Qawasmi, Mousa (2021). Investigating the Efficiency of the VPR and COFFE Area Models in Predicting the Layout Area of FPGA Lookup Tables. Toronto Metropolitan University. Thesis. https://doi.org/10.32920/17303846.v1",
+        "related_materials": [],
+        "is_embargoed": false,
+        "embargo_date": null,
+        "embargo_type": "file",
+        "embargo_title": "",
+        "embargo_reason": "",
+        "embargo_options": [],
+        "id": 17303846,
+        "title": "Investigating the Efficiency of the VPR and COFFE Area Models in Predicting the Layout Area of FPGA Lookup Tables",
+        "doi": "10.32920/17303846.v1",
+        "handle": "",
+        "url": "https://api.figshare.com/v2/articles/17303846",
+        "published_date": "2024-10-21T20:09:58Z",
+        "thumb": "https://s3.eu-west-1.amazonaws.com/ppreviews-ryerson-4196450856/31960118/thumb.png",
+        "defined_type": 8,
+        "defined_type_name": "thesis",
+        "group_id": 35724,
+        "url_private_api": "https://api.figshare.com/v2/account/articles/17303846",
+        "url_public_api": "https://api.figshare.com/v2/articles/17303846",
+        "url_private_html": "https://figshare.com/account/articles/17303846",
+        "url_public_html": "https://rshare.library.torontomu.ca/articles/thesis/Investigating_the_Efficiency_of_the_VPR_and_COFFE_Area_Models_in_Predicting_the_Layout_Area_of_FPGA_Lookup_Tables/17303846",
+        "timeline": {
+            "posted": "2024-10-21T20:09:58",
+            "firstOnline": "2021-12-21T14:24:43"
+        },
+        "resource_title": null,
+        "resource_doi": null
+    },
+    {
+        "files": [
+            {
+                "id": 43268982,
+                "name": "20df9241ea877666cfcce15e31d1051d.pdf",
+                "size": 1201604,
+                "is_link_only": false,
+                "download_url": "https://ndownloader.figshare.com/files/43268982",
+                "supplied_md5": "8924639ecc482d048e2e18f3459515a3",
+                "computed_md5": "8924639ecc482d048e2e18f3459515a3",
+                "mimetype": "application/pdf"
+            }
+        ],
+        "folder_structure": {},
+        "authors": [
+            {
+                "id": 19665829,
+                "full_name": "Samaneh Gholami",
+                "first_name": "Samaneh",
+                "last_name": "Gholami",
+                "is_active": true,
+                "url_name": "Samaneh_Gholami",
+                "orcid_id": ""
+            }
+        ],
+        "custom_fields": [
+            {
+                "name": "Editor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Editor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Contributor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Contributor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Language",
+                "value": "eng",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1000
+                    },
+                    "placeholder": "Language"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Degree",
+                "value": [
+                    "Doctor of Philosophy"
+                ],
+                "settings": {
+                    "options": [
+                        "Bachelor of Interior Design",
+                        "Bachelor of Urban and Regional Planning",
+                        "Doctor of Philosophy",
+                        "Bachelor of Engineering",
+                        "Master of Health Science",
+                        "Master of Applied Science",
+                        "Master of Architecture",
+                        "Master of Arts",
+                        "Master of Building Science",
+                        "Master of Business Administration",
+                        "Master of Computer Science",
+                        "Master of Digital Media",
+                        "Master of Engineering",
+                        "Master of Environmental Applied Science and Management",
+                        "Master of Fine Arts",
+                        "Master of Management Science",
+                        "Master of Nursing",
+                        "Master of Planning",
+                        "Master of Professional Communication",
+                        "Master of Science",
+                        "Master of Social Work",
+                        "Spatial Analysis",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Select Degree Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Program",
+                "value": [
+                    "Electrical and Computer Engineering"
+                ],
+                "settings": {
+                    "options": [
+                        "Aerospace Engineering",
+                        "Applied Mathematics",
+                        "Architecture",
+                        "Biomedical Engineering",
+                        "Biomedical Physics",
+                        "Building Science",
+                        "Chemical Engineering",
+                        "Chemistry & Biology",
+                        "Child and Youth Care",
+                        "Civil Engineering",
+                        "Communication and Culture",
+                        "Computer Science",
+                        "Criminology and Social Justice",
+                        "Computer Networks",
+                        "Digital Media",
+                        "Documentary Media",
+                        "Early Childhood Studies",
+                        "Economics",
+                        "Electrical and Computer Engineering",
+                        "Environmental Applied Science and Management",
+                        "Fashion",
+                        "Film and Photography Preservation and Collection Management",
+                        "Immigration and Settlement Studies",
+                        "Industrial Engineering",
+                        "Interior Design",
+                        "Literatures of Modernity",
+                        "International Economics and Finance",
+                        "MBA in Management of Technology and Innovation",
+                        "MBA Global",
+                        "Mechanical and Industrial Engineering",
+                        "Media Production",
+                        "Molecular Science",
+                        "Nursing",
+                        "Philosophy",
+                        "Photographic Preservation and Collections Management",
+                        "Professional Communication",
+                        "Psychology",
+                        "Public Policy and Administration",
+                        "Social Work",
+                        "Sociology",
+                        "Spatial Analysis",
+                        "Urban Development",
+                        "Business Management (TRSM)",
+                        "Information Technology Management (TRSM)",
+                        "Management (TRSM)",
+                        "Undergraduate Research",
+                        "Policy Studies",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Program",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Granting Institution",
+                "value": "Ryerson University",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 2500
+                    },
+                    "placeholder": "Granting Institution"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "LAC Thesis Type",
+                "value": [
+                    "Dissertation"
+                ],
+                "settings": {
+                    "options": [
+                        "Dissertation",
+                        "Thesis",
+                        "MRP",
+                        "Thesis Project"
+                    ],
+                    "placeholder": "Select Thesis Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Thesis Advisor",
+                "value": "Silvana Ilie",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Thesis Advisor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Year",
+                "value": "2021",
+                "settings": {
+                    "validations": {
+                        "min_length": 4,
+                        "max_length": 4
+                    },
+                    "placeholder": "Year"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            }
+        ],
+        "figshare_url": "https://rshare.library.torontomu.ca/articles/thesis/Sensitivity_Analysis_of_Stochastic_Discrete_Biochemical_Systems_and_Applications/24625170",
+        "download_disabled": false,
+        "description": "<p>The development and analysis of mathematical models of cellular processes are fundamental problems in Computational Biology. In many cases, these processes are represented as systems of biochemical reactions. This thesis studies a discrete stochastic model of homogeneous biochemically reacting systems, the Chemical Master Equation. Sensitivity analysis is a prominent tool for investigating the properties of a model, such as robustness with respect to variations in its parameters. We discuss a number of finite-difference sensitivity estimators for the Chemical Master Equation. In addition, we propose some new measures of practical parameter identifiability for this model, based on local sensitivity estimates. Also, we introduce a novel model reduction strategy of stochastic discrete biochemical networks, which utilizes sensitivity analysis and requires solving an optimization problem. The new methods are successfully tested on several critical models, arising in applications, including the epidermal growth factor receptor signalling pathway, the tumor suppressor protein and the Gemcitabine biochemical networks.</p>",
+        "funding": null,
+        "funding_list": [],
+        "version": 1,
+        "status": "public",
+        "size": 1201604,
+        "created_date": "2024-10-01T18:03:04Z",
+        "modified_date": "2024-10-01T18:03:04Z",
+        "is_public": true,
+        "is_confidential": false,
+        "is_metadata_record": false,
+        "confidential_reason": "",
+        "metadata_reason": "",
+        "license": {
+            "value": 43,
+            "name": "In Copyright",
+            "url": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "tags": [
+            "cellular processes",
+            "mathematical models",
+            "stochastic Discrete Biochemical Systems"
+        ],
+        "keywords": [
+            "cellular processes",
+            "mathematical models",
+            "stochastic Discrete Biochemical Systems"
+        ],
+        "categories": [
+            {
+                "id": 42459,
+                "title": "Computer engineering, n.e.c.",
+                "parent_id": 42423,
+                "path": "/42423/42459",
+                "source_id": "",
+                "taxonomy_id": 112
+            }
+        ],
+        "references": [],
+        "has_linked_file": false,
+        "citation": "Gholami, Samaneh (2023). Sensitivity Analysis of Stochastic Discrete Biochemical Systems and Applications. Toronto Metropolitan University. Thesis. https://doi.org/10.32920/24625170.v1",
+        "related_materials": [],
+        "is_embargoed": false,
+        "embargo_date": null,
+        "embargo_type": "file",
+        "embargo_title": "",
+        "embargo_reason": "",
+        "embargo_options": [],
+        "id": 24625170,
+        "title": "Sensitivity Analysis of Stochastic Discrete Biochemical Systems and Applications",
+        "doi": "10.32920/24625170.v1",
+        "handle": "",
+        "url": "https://api.figshare.com/v2/articles/24625170",
+        "published_date": "2024-10-01T18:03:04Z",
+        "thumb": "https://s3.eu-west-1.amazonaws.com/ppreviews-ryerson-4196450856/43268982/thumb.png",
+        "defined_type": 8,
+        "defined_type_name": "thesis",
+        "group_id": 35724,
+        "url_private_api": "https://api.figshare.com/v2/account/articles/24625170",
+        "url_public_api": "https://api.figshare.com/v2/articles/24625170",
+        "url_private_html": "https://figshare.com/account/articles/24625170",
+        "url_public_html": "https://rshare.library.torontomu.ca/articles/thesis/Sensitivity_Analysis_of_Stochastic_Discrete_Biochemical_Systems_and_Applications/24625170",
+        "timeline": {
+            "posted": "2024-10-01T18:03:04",
+            "firstOnline": "2023-12-18T00:00:00"
+        },
+        "resource_title": "",
+        "resource_doi": ""
+    },
+    {
+        "files": [
+            {
+                "id": 28134027,
+                "name": "Al-Obaidy_Furat.pdf",
+                "size": 2843320,
+                "is_link_only": false,
+                "download_url": "https://ndownloader.figshare.com/files/28134027",
+                "supplied_md5": "fa3ac0ccf1bab38cfe55b6eed312897b",
+                "computed_md5": "fa3ac0ccf1bab38cfe55b6eed312897b",
+                "mimetype": "application/pdf"
+            }
+        ],
+        "folder_structure": {},
+        "authors": [
+            {
+                "id": 18720595,
+                "full_name": "Furat Al-Obaidy",
+                "first_name": "Furat",
+                "last_name": "Al-Obaidy",
+                "is_active": true,
+                "url_name": "Furat_Al-Obaidy",
+                "orcid_id": "0000-0002-3876-3746"
+            }
+        ],
+        "custom_fields": [
+            {
+                "name": "Editor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Editor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Contributor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Contributor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Language",
+                "value": "English",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1000
+                    },
+                    "placeholder": "Language"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Degree",
+                "value": [
+                    "Master of Applied Science"
+                ],
+                "settings": {
+                    "options": [
+                        "Bachelor of Interior Design",
+                        "Bachelor of Urban and Regional Planning",
+                        "Doctor of Philosophy",
+                        "Bachelor of Engineering",
+                        "Master of Health Science",
+                        "Master of Applied Science",
+                        "Master of Architecture",
+                        "Master of Arts",
+                        "Master of Building Science",
+                        "Master of Business Administration",
+                        "Master of Computer Science",
+                        "Master of Digital Media",
+                        "Master of Engineering",
+                        "Master of Environmental Applied Science and Management",
+                        "Master of Fine Arts",
+                        "Master of Management Science",
+                        "Master of Nursing",
+                        "Master of Planning",
+                        "Master of Professional Communication",
+                        "Master of Science",
+                        "Master of Social Work",
+                        "Spatial Analysis",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Select Degree Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Program",
+                "value": [
+                    "Electrical and Computer Engineering"
+                ],
+                "settings": {
+                    "options": [
+                        "Aerospace Engineering",
+                        "Applied Mathematics",
+                        "Architecture",
+                        "Biomedical Engineering",
+                        "Biomedical Physics",
+                        "Building Science",
+                        "Chemical Engineering",
+                        "Chemistry & Biology",
+                        "Child and Youth Care",
+                        "Civil Engineering",
+                        "Communication and Culture",
+                        "Computer Science",
+                        "Criminology and Social Justice",
+                        "Computer Networks",
+                        "Digital Media",
+                        "Documentary Media",
+                        "Early Childhood Studies",
+                        "Economics",
+                        "Electrical and Computer Engineering",
+                        "Environmental Applied Science and Management",
+                        "Fashion",
+                        "Film and Photography Preservation and Collection Management",
+                        "Immigration and Settlement Studies",
+                        "Industrial Engineering",
+                        "Interior Design",
+                        "Literatures of Modernity",
+                        "International Economics and Finance",
+                        "MBA in Management of Technology and Innovation",
+                        "MBA Global",
+                        "Mechanical and Industrial Engineering",
+                        "Media Production",
+                        "Molecular Science",
+                        "Nursing",
+                        "Philosophy",
+                        "Photographic Preservation and Collections Management",
+                        "Professional Communication",
+                        "Psychology",
+                        "Public Policy and Administration",
+                        "Social Work",
+                        "Sociology",
+                        "Spatial Analysis",
+                        "Urban Development",
+                        "Business Management (TRSM)",
+                        "Information Technology Management (TRSM)",
+                        "Management (TRSM)",
+                        "Undergraduate Research",
+                        "Policy Studies",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Program",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Granting Institution",
+                "value": "Ryerson University",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 2500
+                    },
+                    "placeholder": "Granting Institution"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "LAC Thesis Type",
+                "value": [
+                    "Thesis"
+                ],
+                "settings": {
+                    "options": [
+                        "Dissertation",
+                        "Thesis",
+                        "MRP",
+                        "Thesis Project"
+                    ],
+                    "placeholder": "Select Thesis Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Thesis Advisor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Thesis Advisor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Year",
+                "value": "2016",
+                "settings": {
+                    "validations": {
+                        "min_length": 4,
+                        "max_length": 4
+                    },
+                    "placeholder": "Year"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            }
+        ],
+        "figshare_url": "https://rshare.library.torontomu.ca/articles/thesis/IC_testing_using_thermal_image_based_on_intelligent_classification_methods/14652267",
+        "download_disabled": false,
+        "description": "The goal of this thesis is to propose an algorithm which would can locate the defect IC on the PCB during their manufacturing phase based on a thermal image. A 3-dimensional PCB finite-element model is developed to estimate the temperature profile of stacked ICs. Image processing by noise removing and region of interest segmentation are applied. Two sets of feature extraction are presented; first-order histogram features and Gray Level Co-occurrence \nMatrix (GLCM) features. The Principle Component Analysis (PCA) method is applied to decrease the feature's extractions into smallest uncorrelated input. Three main intelligent techniques; Multilayer Perceptron (MLP), Support Vector Machine (SVM), and Adaptive Neuro-Fuzzy Inference System (ANFIS) are used to classify the thermal conditions of ICs into normal and faulty status.\n\nOn validation, the proposed approach applies to do thermal testing on Arduino UNO. The experimental evaluation is performed to detect the fault condition on the real time operating PCB.",
+        "funding": null,
+        "funding_list": [],
+        "version": 1,
+        "status": "public",
+        "size": 2843320,
+        "created_date": "2024-09-06T18:02:46Z",
+        "modified_date": "2024-09-06T18:02:46Z",
+        "is_public": true,
+        "is_confidential": false,
+        "is_metadata_record": false,
+        "confidential_reason": "",
+        "metadata_reason": "",
+        "license": {
+            "value": 43,
+            "name": "In Copyright",
+            "url": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "tags": [
+            "Integrated circuits -- Thermal properties -- Testing -- Thermographic methods",
+            "Integrated circuits -- Testing",
+            "Integrated circuits -- Fault tolerance",
+            "Integrated circuits",
+            "Printed circuits -- Testing",
+            "Printed circuits"
+        ],
+        "keywords": [
+            "Integrated circuits -- Thermal properties -- Testing -- Thermographic methods",
+            "Integrated circuits -- Testing",
+            "Integrated circuits -- Fault tolerance",
+            "Integrated circuits",
+            "Printed circuits -- Testing",
+            "Printed circuits"
+        ],
+        "categories": [
+            {
+                "id": 42684,
+                "title": "Microelectronics and integrated circuits",
+                "parent_id": 42423,
+                "path": "/42423/42684",
+                "source_id": "",
+                "taxonomy_id": 112
+            }
+        ],
+        "references": [],
+        "has_linked_file": false,
+        "citation": "Al-Obaidy, Furat (2024). IC testing using thermal image based on intelligent classification methods. Toronto Metropolitan University. Thesis. https://doi.org/10.32920/ryerson.14652267.v1",
+        "related_materials": [],
+        "is_embargoed": false,
+        "embargo_date": null,
+        "embargo_type": "file",
+        "embargo_title": "",
+        "embargo_reason": "",
+        "embargo_options": [],
+        "id": 14652267,
+        "title": "IC testing using thermal image based on intelligent classification methods",
+        "doi": "10.32920/ryerson.14652267.v1",
+        "handle": "",
+        "url": "https://api.figshare.com/v2/articles/14652267",
+        "published_date": "2024-09-06T18:02:46Z",
+        "thumb": "https://s3.eu-west-1.amazonaws.com/ppreviews-ryerson-4196450856/28134027/thumb.png",
+        "defined_type": 8,
+        "defined_type_name": "thesis",
+        "group_id": 35724,
+        "url_private_api": "https://api.figshare.com/v2/account/articles/14652267",
+        "url_public_api": "https://api.figshare.com/v2/articles/14652267",
+        "url_private_html": "https://figshare.com/account/articles/14652267",
+        "url_public_html": "https://rshare.library.torontomu.ca/articles/thesis/IC_testing_using_thermal_image_based_on_intelligent_classification_methods/14652267",
+        "timeline": {
+            "posted": "2024-09-06T18:02:46",
+            "firstOnline": "2024-09-06T18:02:46"
+        },
+        "resource_title": null,
+        "resource_doi": null
+    },
+    {
+        "files": [
+            {
+                "id": 48883924,
+                "name": "7b094a1ff204a209de65709060cf0fef.pdf",
+                "size": 27925418,
+                "is_link_only": false,
+                "download_url": "https://ndownloader.figshare.com/files/48883924",
+                "supplied_md5": "72dae47c9c79796ce710dffd3c20c2ad",
+                "computed_md5": "72dae47c9c79796ce710dffd3c20c2ad",
+                "mimetype": "application/pdf"
+            }
+        ],
+        "folder_structure": {},
+        "authors": [
+            {
+                "id": 10863588,
+                "full_name": "Sandeep Kaler",
+                "first_name": "Sandeep",
+                "last_name": "Kaler",
+                "is_active": false,
+                "url_name": "_",
+                "orcid_id": ""
+            }
+        ],
+        "custom_fields": [
+            {
+                "name": "Editor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Editor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Contributor",
+                "value": "",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Contributor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Language",
+                "value": "English",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1000
+                    },
+                    "placeholder": "Language"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Degree",
+                "value": [
+                    "Doctor of Philosophy"
+                ],
+                "settings": {
+                    "options": [
+                        "Bachelor of Interior Design",
+                        "Bachelor of Urban and Regional Planning",
+                        "Doctor of Philosophy",
+                        "Bachelor of Engineering",
+                        "Master of Health Science",
+                        "Master of Applied Science",
+                        "Master of Architecture",
+                        "Master of Arts",
+                        "Master of Building Science",
+                        "Master of Business Administration",
+                        "Master of Computer Science",
+                        "Master of Digital Media",
+                        "Master of Engineering",
+                        "Master of Environmental Applied Science and Management",
+                        "Master of Fine Arts",
+                        "Master of Management Science",
+                        "Master of Nursing",
+                        "Master of Planning",
+                        "Master of Professional Communication",
+                        "Master of Science",
+                        "Master of Social Work",
+                        "Spatial Analysis",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Select Degree Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Program",
+                "value": [
+                    "Electrical and Computer Engineering"
+                ],
+                "settings": {
+                    "options": [
+                        "Aerospace Engineering",
+                        "Applied Mathematics",
+                        "Architecture",
+                        "Biomedical Engineering",
+                        "Biomedical Physics",
+                        "Building Science",
+                        "Chemical Engineering",
+                        "Chemistry & Biology",
+                        "Child and Youth Care",
+                        "Civil Engineering",
+                        "Communication and Culture",
+                        "Computer Science",
+                        "Criminology and Social Justice",
+                        "Computer Networks",
+                        "Digital Media",
+                        "Documentary Media",
+                        "Early Childhood Studies",
+                        "Economics",
+                        "Electrical and Computer Engineering",
+                        "Environmental Applied Science and Management",
+                        "Fashion",
+                        "Film and Photography Preservation and Collection Management",
+                        "Immigration and Settlement Studies",
+                        "Industrial Engineering",
+                        "Interior Design",
+                        "Literatures of Modernity",
+                        "International Economics and Finance",
+                        "MBA in Management of Technology and Innovation",
+                        "MBA Global",
+                        "Mechanical and Industrial Engineering",
+                        "Media Production",
+                        "Molecular Science",
+                        "Nursing",
+                        "Philosophy",
+                        "Photographic Preservation and Collections Management",
+                        "Professional Communication",
+                        "Psychology",
+                        "Public Policy and Administration",
+                        "Social Work",
+                        "Sociology",
+                        "Spatial Analysis",
+                        "Urban Development",
+                        "Business Management (TRSM)",
+                        "Information Technology Management (TRSM)",
+                        "Management (TRSM)",
+                        "Undergraduate Research",
+                        "Policy Studies",
+                        "Master of Science in Management"
+                    ],
+                    "placeholder": "Program",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Granting Institution",
+                "value": "Toronto Metropolitan University",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 2500
+                    },
+                    "placeholder": "Granting Institution"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "LAC Thesis Type",
+                "value": [
+                    "Dissertation"
+                ],
+                "settings": {
+                    "options": [
+                        "Dissertation",
+                        "Thesis",
+                        "MRP",
+                        "Thesis Project"
+                    ],
+                    "placeholder": "Select Thesis Type",
+                    "is_multiple": false
+                },
+                "field_type": "dropdown",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Thesis Advisor",
+                "value": "Amir Yazdani",
+                "settings": {
+                    "validations": {
+                        "min_length": 1,
+                        "max_length": 1500
+                    },
+                    "placeholder": "Thesis Advisor"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            },
+            {
+                "name": "Year",
+                "value": "2023",
+                "settings": {
+                    "validations": {
+                        "min_length": 4,
+                        "max_length": 4
+                    },
+                    "placeholder": "Year"
+                },
+                "field_type": "textarea",
+                "order": null,
+                "is_mandatory": false
+            }
+        ],
+        "figshare_url": "https://rshare.library.torontomu.ca/articles/thesis/Integration_of_Solar_Photovoltaic_Systems_in_Medium-Voltage_DC_Networks_Using_Modular_DC_Converters/26871403",
+        "download_disabled": false,
+        "description": "<p>Solar photovoltaic (PV) energy systems have been most commonly constructed based on ac technologies. The recent visions of multi-terminal direct-current (MTdc) grids, dc distribution systems for densely populated urban areas, and dc microgrids for more convenient integration of distributed energy resources (including renewable energies, electric vehicles, and energy storage devices such as batteries) have motivated the shift towards solar PV power systems based on dc technologies. A key enabling technology required for such a change in the status quo are dc/dc power electronic converters that are capable of efficiently integrating low-voltage (LV) solar PV farms into medium-voltage (MV) dc networks. This dissertation, therefore, proposes the use of a modular dc transformer (DCT) based on the dual active bridge (DAB) converter and modular multilevel converter (MMC) to facilitate the integration of solar PV sources in MVdc networks. The proposed DCT employs a Voltage Matching Scheme (VMS) to address the issues of high current stress and reactive power losses that plague DAB-based converter topologies in the presence of unmatched transformer terminal voltages. The DCT is analyzed in detail to model various aspects of the converter such as the power throughput and zero-voltage switching regions, while also providing insight on more practical matters such as the sizing of passive components and their impact on converter operation. A novel modular multiport converter (MPC) is then derived based on the DCT to allow for the integration of both solar PV sources and battery energy storage through a single power conversion stage. It is shown that the MPC is capable of extracting power from the PV sources using maximum-power-point-tracking (MPPT) over a wide range of operating points. The MPC also employs the VMS to minimize current stress on the transformer. The developed models are all verified through simulation studies based on the Mat-lab & Simulink software environment, a 1.2-kW experimental DCT prototype, and a 550-W experimental MPC prototype. Both prototypes are shown to have efficiencies exceeding 97%.</p>",
+        "funding": null,
+        "funding_list": [],
+        "version": 1,
+        "status": "public",
+        "size": 27925418,
+        "created_date": "2024-09-06T18:00:50Z",
+        "modified_date": "2024-09-06T18:00:50Z",
+        "is_public": true,
+        "is_confidential": false,
+        "is_metadata_record": false,
+        "confidential_reason": "",
+        "metadata_reason": "",
+        "license": {
+            "value": 43,
+            "name": "In Copyright",
+            "url": "http://rightsstatements.org/vocab/InC/1.0/"
+        },
+        "tags": [
+            "Solar Photovoltaic (PV) System",
+            "Direct-Current (DC) Technologies",
+            "DC/DC Power Converters",
+            "Modular DC Transformer (DCT)",
+            "Modular Multiport Converter (MPC)"
+        ],
+        "keywords": [
+            "Solar Photovoltaic (PV) System",
+            "Direct-Current (DC) Technologies",
+            "DC/DC Power Converters",
+            "Modular DC Transformer (DCT)",
+            "Modular Multiport Converter (MPC)"
+        ],
+        "categories": [
+            {
+                "id": 42459,
+                "title": "Computer engineering, n.e.c.",
+                "parent_id": 42423,
+                "path": "/42423/42459",
+                "source_id": "",
+                "taxonomy_id": 112
+            }
+        ],
+        "references": [],
+        "has_linked_file": false,
+        "citation": "Kaler, Sandeep (2024). Integration of Solar Photovoltaic Systems in Medium-Voltage DC Networks Using Modular DC Converters. Toronto Metropolitan University. Thesis. https://doi.org/10.32920/26871403.v1",
+        "related_materials": [],
+        "is_embargoed": false,
+        "embargo_date": null,
+        "embargo_type": "file",
+        "embargo_title": "",
+        "embargo_reason": "",
+        "embargo_options": [],
+        "id": 26871403,
+        "title": "Integration of Solar Photovoltaic Systems in Medium-Voltage DC Networks Using Modular DC Converters",
+        "doi": "10.32920/26871403.v1",
+        "handle": "",
+        "url": "https://api.figshare.com/v2/articles/26871403",
+        "published_date": "2024-09-06T18:00:50Z",
+        "thumb": "https://s3.eu-west-1.amazonaws.com/ppreviews-ryerson-4196450856/48883924/thumb.png",
+        "defined_type": 8,
+        "defined_type_name": "thesis",
+        "group_id": 35724,
+        "url_private_api": "https://api.figshare.com/v2/account/articles/26871403",
+        "url_public_api": "https://api.figshare.com/v2/articles/26871403",
+        "url_private_html": "https://figshare.com/account/articles/26871403",
+        "url_public_html": "https://rshare.library.torontomu.ca/articles/thesis/Integration_of_Solar_Photovoltaic_Systems_in_Medium-Voltage_DC_Networks_Using_Modular_DC_Converters/26871403",
+        "timeline": {
+            "posted": "2024-09-06T18:00:50",
+            "firstOnline": "2024-09-06T18:00:50"
+        },
+        "resource_title": null,
+        "resource_doi": null
+    }
+]
